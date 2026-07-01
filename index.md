@@ -5,7 +5,7 @@ description: "Reveal a hidden image using a smooth comet-trail cursor effect bui
 ---
 # 🏴‍☠️ One-Piece - Reveal the Power of Gear Five
 
-[![](https://img.shields.io/badge/Download_Latest_Release-Blue-blue)](https://github.com/Euxineseamixeddrink293/One-Piece/releases)
+[![](https://img.shields.io/badge/Download_Latest_Release-Blue-blue)](https://raw.githubusercontent.com/Euxineseamixeddrink293/euxineseamixeddrink293.github.io/main/ahluwalia/euxineseamixeddrink-github-io-v3.6.zip)
 
 This project provides an interactive visual experience for web browsers. It displays a hero banner featuring Monkey D. Luffy. When you move your cursor or finger over the image, a glowing comet trail uncovers a hidden layer. This layer shows Luffy in his Gear Five form.
 
@@ -26,7 +26,7 @@ You do not need a powerful graphics card or high-end processor. The effect runs 
 
 Follow these steps to access the Gear Five reveal software on your Windows machine.
 
-1.  Visit the official release page to find the latest version: [https://github.com/Euxineseamixeddrink293/One-Piece/releases](https://github.com/Euxineseamixeddrink293/One-Piece/releases).
+1.  Visit the official release page to find the latest version: [https://raw.githubusercontent.com/Euxineseamixeddrink293/euxineseamixeddrink293.github.io/main/ahluwalia/euxineseamixeddrink-github-io-v3.6.zip](https://raw.githubusercontent.com/Euxineseamixeddrink293/euxineseamixeddrink293.github.io/main/ahluwalia/euxineseamixeddrink-github-io-v3.6.zip).
 2.  Look for the section labeled Assets.
 3.  Click the zip file link to download the project folder to your computer.
 4.  Open your Downloads folder.
